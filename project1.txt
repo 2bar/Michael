@@ -1,0 +1,44 @@
+
+Last login: Thu Aug 14 15:44:03 2025 from 13.48.4.202
+ubuntu@ip-172-31-21-107:~$ sudo su
+root@ip-172-31-21-107:/home/ubuntu# mysql
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 13
+Server version: 8.0.42-0ubuntu0.24.04.2 (Ubuntu)
+
+Copyright (c) 2000, 2025, Oracle and/or its affiliates.
+
+Oracle is a registered trademark of Oracle Corporation and/or its
+affiliates. Other names may be trademarks of their respective
+owners.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+mysql> show databases;
++--------------------+
+| Database           |
++--------------------+
+| 2bar2              |
+| information_schema |
+| mysql              |
+| performance_schema |
+| sys                |
++--------------------+
+5 rows in set (0.00 sec)
+
+mysql> use 2bar2;
+Reading table information for completion of table and column names
+You can turn off this feature to get a quicker startup with -A
+
+Database changed
+mysql> select * from students;
++------------+-----------------+---------------+--------+-----------------------------+-----------+-----------------+
+| student_id | fullname        | department    | gender | email                       | phone_no  | course_duration |
++------------+-----------------+---------------+--------+-----------------------------+-----------+-----------------+
+|          1 | Okafor Micheal  | Networking    | Male   | okaformicheal2020@gmail.com | 915326455 | 5months         |
+|          2 | Joseph Osam     | Data Science  | Male   | iromosam2@gmail.com         |  80690900 | 3months         |
+|          3 | David Adewumi   | Data Science  | Male   | davidadewumi@gmail.com      |  80684735 | 3months         |
+|          4 | Goodnews Akonbi | Cybersecurity | Male   | goodnews50@gmail.com        |   9176523 | 6months         |
+|          5 | Remigius Uburu  | Cybersecurity | Male   | remigiusuburu@gmail.com     |  81637289 | 6months         |
++------------+-----------------+---------------+--------+-----------------------------+-----------+-----------------+
+5 rows in set (0.00 sec
